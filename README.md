@@ -2,7 +2,7 @@
 
 Mahasiswa D4 Teknik Informatika di **Politeknik Elektronika Negeri Surabaya (PENS)** yang tertarik pada pengembangan web (**Web Development**), dan robotika (**UKM Roboholic PENS**).
 
-- 🔭 **Saat ini sedang mengembangkan:** Website portofolio pribadi & proyek interaktif berbasis web (`Orbitopia`, `web-profile`)
+- 🔭 **Saat ini sedang mengembangkan:** Website portofolio pribadi & proyek interaktif berbasis web (`web-profile`, `Orbitopia`)
 - 🤖 **Proyek Hardware & Robotika:** Sumo Robot 500g (ESP32) dan ESP32-C3 OLED Keychain (`GifDisplay` & `DinoRunner`)
 - 🌐 **Portfolio Website:** [barack-putra.github.io/web-profile](https://barack-putra.github.io/web-profile/)
 
